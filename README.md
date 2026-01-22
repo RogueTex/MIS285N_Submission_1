@@ -10,6 +10,13 @@ Submissions for MIS285N Coursework Assignment 1.
 
 ## Results
 
+### Problem 1: Logistic Regression on MNIST
+- Testing accuracy: **92.32%**
+
+### Problem 2: CNN on MNIST
+- Testing accuracy: **99.54%**
+
+### Problem 3: CAPTCHA Solving
 | Dataset | Accuracy |
 |---------|----------|
 | Public Clean | 2438/2500 = 97.52% |
